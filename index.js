@@ -119,7 +119,7 @@
         MAX_OBSTACLE_LENGTH: 3,
         MAX_OBSTACLE_DUPLICATION: 2,
         MAX_SPEED: 13,
-        MAX_JUMP_HIGHT: 500,
+        MAX_JUMP_HIGHT: 5,
         MIN_JUMP_HEIGHT: 500, //35
         MOBILE_SPEED_COEFFICIENT: 1.2,
         RESOURCE_TEMPLATE_ID: 'audio-resources',
